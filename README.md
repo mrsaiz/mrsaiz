@@ -20,16 +20,10 @@ A Development Platform, cloud-based, that provides a complete development enviro
 To orchestrate the process I use technologies like Terraform, Helm, GitHub Actions, Jenkins, ArgoCD.
 
 
-### My github stats 📈 
+### My GitHub activity 📈
 
 <picture>
-<source 
-  srcset="https://github-readme-stats.vercel.app/api?username=mrsaiz&show_icons=true&theme=dark&count_private=true"
-  media="(prefers-color-scheme: dark)"
-/>
-<source
-  srcset="https://github-readme-stats.vercel.app/api?username=mrsaiz&show_icons=true&count_private=true"
-  media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-/>
-<img src="https://github-readme-stats.vercel.app/api?username=mrsaiz&show_icons=true&count_private=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="assets/contributions-light.svg">
+  <img alt="Contribution graph for the last year, including private contributions in organizations" src="assets/contributions-light.svg">
 </picture>
